@@ -42664,5 +42664,18 @@
     "start_date_local": "2026-11-28T07:57:39Z",
     "type": "EBikeRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 3031.1,
+    "elevation_gain": 39.0,
+    "id": "21151873759",
+    "moving_time": 3045.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-28T17:28:20Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
