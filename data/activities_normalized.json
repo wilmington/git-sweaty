@@ -42690,5 +42690,18 @@
     "start_date_local": "2026-11-29T11:55:41Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 33110.7,
+    "elevation_gain": 831.0,
+    "id": "21171364645",
+    "moving_time": 6709.0,
+    "name": "Day off.",
+    "raw_activity_type": "EBikeRide",
+    "raw_type": "EBikeRide",
+    "start_date_local": "2026-11-30T08:38:22Z",
+    "type": "EBikeRide",
+    "year": 2026
   }
 ]
