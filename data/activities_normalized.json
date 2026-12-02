@@ -42703,5 +42703,18 @@
     "start_date_local": "2026-11-30T08:38:22Z",
     "type": "EBikeRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 1001.1,
+    "elevation_gain": 3.0,
+    "id": "21192311702",
+    "moving_time": 679.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-02T07:14:56Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
