@@ -29573,6 +29573,24 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21192311702",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 19,
+      "name": "1",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21210655660",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 19,
+      "name": "2",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21210890096",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51894,6 +51912,16 @@
           "distance": 29066.7,
           "elevation_gain": 252.0,
           "moving_time": 3809.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21210655660",
+            "21210890096"
+          ],
+          "count": 2,
+          "distance": 26607.800000000003,
+          "elevation_gain": 57.0,
+          "moving_time": 3148.0
         }
       },
       "Walk": {
@@ -53245,7 +53273,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:52:36.787759+00:00",
+  "generated_at": "2026-12-03T17:01:37.805591+00:00",
   "other_bucket": "OtherSports",
   "repo": "wilmington/git-sweaty",
   "source": "strava",
