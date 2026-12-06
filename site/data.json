@@ -29609,6 +29609,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21233398145",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 9,
+      "name": "E-MTB",
+      "subtype": "EBikeRide",
+      "type": "EBikeRide",
+      "url": "https://www.strava.com/activities/21242841475",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 16,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21245060295",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50559,6 +50577,15 @@
           "distance": 33110.7,
           "elevation_gain": 831.0,
           "moving_time": 6709.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21242841475"
+          ],
+          "count": 1,
+          "distance": 40512.6,
+          "elevation_gain": 906.0,
+          "moving_time": 7089.0
         }
       },
       "EMountainBikeRide": {
@@ -53267,6 +53294,15 @@
           "distance": 1001.1,
           "elevation_gain": 3.0,
           "moving_time": 679.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21245060295"
+          ],
+          "count": 1,
+          "distance": 2481.7,
+          "elevation_gain": 64.0,
+          "moving_time": 2232.0
         }
       },
       "Workout": {
@@ -53309,7 +53345,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:09:19.574146+00:00",
+  "generated_at": "2026-12-06T22:15:46.926459+00:00",
   "other_bucket": "OtherSports",
   "repo": "wilmington/git-sweaty",
   "source": "strava",
