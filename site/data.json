@@ -29627,6 +29627,24 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21245060295",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 12,
+      "name": "Lunch Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21255964436",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 16,
+      "name": "2dfsfgadfgsdghsfthsr",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21256860807",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51985,6 +52003,15 @@
           "distance": 14103.0,
           "elevation_gain": 288.0,
           "moving_time": 2808.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21256860807"
+          ],
+          "count": 1,
+          "distance": 50119.9,
+          "elevation_gain": 270.0,
+          "moving_time": 5714.0
         }
       },
       "Walk": {
@@ -53303,6 +53330,15 @@
           "distance": 2481.7,
           "elevation_gain": 64.0,
           "moving_time": 2232.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21255964436"
+          ],
+          "count": 1,
+          "distance": 1979.1,
+          "elevation_gain": 65.0,
+          "moving_time": 1518.0
         }
       },
       "Workout": {
@@ -53345,7 +53381,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:15:46.926459+00:00",
+  "generated_at": "2026-12-08T03:59:45.401888+00:00",
   "other_bucket": "OtherSports",
   "repo": "wilmington/git-sweaty",
   "source": "strava",
