@@ -42820,5 +42820,83 @@
     "start_date_local": "2026-12-07T16:16:19Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 14499.1,
+    "elevation_gain": 122.0,
+    "id": "21293756558",
+    "moving_time": 1708.0,
+    "name": "1",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T18:46:11Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 9567.6,
+    "elevation_gain": 138.0,
+    "id": "21293864179",
+    "moving_time": 1338.0,
+    "name": "2",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T19:15:28Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 16661.1,
+    "elevation_gain": 96.0,
+    "id": "21294059501",
+    "moving_time": 1981.0,
+    "name": "3",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T19:39:21Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 2275.3,
+    "elevation_gain": 88.0,
+    "id": "21303667174",
+    "moving_time": 1983.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-11T13:02:09Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 9571.6,
+    "elevation_gain": 136.0,
+    "id": "21304609652",
+    "moving_time": 1643.0,
+    "name": "1",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T17:09:39Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 9683.8,
+    "elevation_gain": 82.0,
+    "id": "21304681925",
+    "moving_time": 1297.0,
+    "name": "2",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T17:37:54Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
