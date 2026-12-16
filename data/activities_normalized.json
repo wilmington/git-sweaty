@@ -43015,5 +43015,44 @@
     "start_date_local": "2026-12-15T12:59:36Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 25146.5,
+    "elevation_gain": 246.0,
+    "id": "21362987555",
+    "moving_time": 2943.0,
+    "name": "1",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T19:54:48Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 11089.5,
+    "elevation_gain": 92.0,
+    "id": "21363146650",
+    "moving_time": 1356.0,
+    "name": "2",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T20:46:14Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 1058.1,
+    "elevation_gain": 50.0,
+    "id": "21369182171",
+    "moving_time": 789.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-17T07:17:19Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
