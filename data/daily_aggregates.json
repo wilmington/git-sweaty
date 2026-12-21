@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:04:22.886939+00:00",
+  "generated_at": "2026-12-21T22:23:29.970623+00:00",
   "years": {
     "2017": {
       "EBikeRide": {
@@ -22444,6 +22444,16 @@
           "distance": 21031.2,
           "elevation_gain": 276.0,
           "moving_time": 2813.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21415899750",
+            "21416156265"
+          ],
+          "count": 2,
+          "distance": 43355.8,
+          "elevation_gain": 329.0,
+          "moving_time": 5257.0
         }
       },
       "Walk": {
