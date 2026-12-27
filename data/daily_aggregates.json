@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:17:07.426042+00:00",
+  "generated_at": "2026-12-27T19:27:08.193704+00:00",
   "years": {
     "2017": {
       "EBikeRide": {
@@ -20966,6 +20966,15 @@
           "distance": 42616.4,
           "elevation_gain": 1208.0,
           "moving_time": 8364.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21477768985"
+          ],
+          "count": 1,
+          "distance": 43439.8,
+          "elevation_gain": 1015.0,
+          "moving_time": 7513.0
         }
       },
       "EMountainBikeRide": {
@@ -23899,6 +23908,15 @@
           "distance": 1507.2,
           "elevation_gain": 101.0,
           "moving_time": 1824.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21478376109"
+          ],
+          "count": 1,
+          "distance": 2005.2,
+          "elevation_gain": 48.0,
+          "moving_time": 1765.0
         }
       },
       "Workout": {
