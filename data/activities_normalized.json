@@ -43249,5 +43249,44 @@
     "start_date_local": "2026-12-27T10:21:18Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 46283.4,
+    "elevation_gain": 1206.0,
+    "id": "21490608713",
+    "moving_time": 8822.0,
+    "name": "E-MTB",
+    "raw_activity_type": "EBikeRide",
+    "raw_type": "EBikeRide",
+    "start_date_local": "2026-12-28T08:03:40Z",
+    "type": "EBikeRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 2060.8,
+    "elevation_gain": 62.0,
+    "id": "21492197379",
+    "moving_time": 1890.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-28T14:47:34Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 1391.9,
+    "elevation_gain": 84.0,
+    "id": "21502206202",
+    "moving_time": 1713.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-29T10:08:06Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

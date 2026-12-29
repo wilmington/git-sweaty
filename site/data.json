@@ -29942,6 +29942,33 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21478376109",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 8,
+      "name": "E-MTB",
+      "subtype": "EBikeRide",
+      "type": "EBikeRide",
+      "url": "https://www.strava.com/activities/21490608713",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 14,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21492197379",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 10,
+      "name": "Morning Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21502206202",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50919,6 +50946,15 @@
           "distance": 43439.8,
           "elevation_gain": 1015.0,
           "moving_time": 7513.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21490608713"
+          ],
+          "count": 1,
+          "distance": 46283.4,
+          "elevation_gain": 1206.0,
+          "moving_time": 8822.0
         }
       },
       "EMountainBikeRide": {
@@ -53861,6 +53897,24 @@
           "distance": 2005.2,
           "elevation_gain": 48.0,
           "moving_time": 1765.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21492197379"
+          ],
+          "count": 1,
+          "distance": 2060.8,
+          "elevation_gain": 62.0,
+          "moving_time": 1890.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21502206202"
+          ],
+          "count": 1,
+          "distance": 1391.9,
+          "elevation_gain": 84.0,
+          "moving_time": 1713.0
         }
       },
       "Workout": {
@@ -53903,7 +53957,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T19:27:08.230061+00:00",
+  "generated_at": "2026-12-29T00:04:58.900094+00:00",
   "other_bucket": "OtherSports",
   "repo": "wilmington/git-sweaty",
   "source": "strava",
