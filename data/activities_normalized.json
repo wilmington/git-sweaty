@@ -43288,5 +43288,18 @@
     "start_date_local": "2026-12-29T10:08:06Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 35026.0,
+    "elevation_gain": 708.0,
+    "id": "21515529114",
+    "moving_time": 7167.0,
+    "name": "E-MTB",
+    "raw_activity_type": "EBikeRide",
+    "raw_type": "EBikeRide",
+    "start_date_local": "2026-12-30T08:31:21Z",
+    "type": "EBikeRide",
+    "year": 2026
   }
 ]
