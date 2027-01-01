@@ -29996,6 +29996,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21530278505",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 13,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21540590239",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -54009,9 +54018,22 @@
           "moving_time": 4349.0
         }
       }
+    },
+    "2027": {
+      "Walk": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21540590239"
+          ],
+          "count": 1,
+          "distance": 2148.1,
+          "elevation_gain": 67.0,
+          "moving_time": 2018.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:12:45.301644+00:00",
+  "generated_at": "2027-01-01T21:35:31.464613+00:00",
   "other_bucket": "OtherSports",
   "repo": "wilmington/git-sweaty",
   "source": "strava",
@@ -54094,6 +54116,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
